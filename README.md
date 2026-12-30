@@ -1,32 +1,33 @@
-<p align="center">
-  <img src="./assets/raphaellsama.png" width="100%" alt="Raphaellsama · Anti-Cheat / Digital Forensics">
-  <img src="./assets/intro.svg" width="100%" alt="Minecraft · Anti-Cheat · Digital Forensics">
-</p>
+<img src="./assets/raphaellsama.png" width="100%" alt="Raphaellsama · @EverVerity">
 
-### Selam, ben Raphaellsama.
+Minecraft için **anti-cheat** ve **dijital inceleme** araçları geliştiriyorum. Bir modun diskte bulunmasıyla oyunda kullanılması arasındaki farkı araştırıyorum.
 
-Minecraft için hile tespit araçları geliştiriyorum. Bir modun bilgisayarda bulunması, oyunda kullanıldığını göstermez. Peki ikisini nasıl ayırt ederiz?
+[**KAMI**](https://github.com/EverVerity/Kami-InjectionFucker)　·　[**AtlasAC**](https://github.com/EverVerity/AtlasAC)　·　[**AAC Wiki**](https://github.com/EverVerity/AAC-Wiki)　·　[Tüm depolar ↗](https://github.com/EverVerity?tab=repositories)
 
-Bu sorunun peşinden giderken Java bytecode’unu inceliyor, çalışan JVM’in açık tuttuğu JAR dosyalarını kontrol ediyor ve silme kayıtlarını oyun oturumuyla karşılaştırıyorum.
+---
 
-## Üzerinde çalıştığım projeler
-
-| Proje | Ne yapıyor? |
-| :--- | :--- |
-| **[KAMI](https://github.com/EverVerity/Kami-InjectionFucker)** | Minecraft oturumundaki modları ve JVM bulgularını inceler. KAMI AI ile seçtiğin bulgunun ne anlama geldiğini sorabilirsin. |
-| **[AtlasAC](https://github.com/EverVerity/AtlasAC)** | Windows ve Linux’ta JAR arşivlerini ve Java sınıflarını tarar. [AAC Wiki](https://github.com/EverVerity/AAC-Wiki) tarama sonuçlarını yorumlamaya yardımcı olur. |
-| **[AtlasAC Mobile](https://github.com/EverVerity/AtlasAC-Mobile)** | Android cihazlarda yerel hile taraması yapar. |
-
-### Minecraft ve masaüstü
-
-[EVATEX](https://github.com/EverVerity/EVATEX) ile Minecraft’a video arka planları ekliyorum. [volt](https://github.com/EverVerity/volt) oyun içi araçlarımı bir araya getiriyor. [AtlasES](https://github.com/EverVerity/AtlasES) ise Windows ve Linux için geliştirdiğim masaüstü kabuğu.
+<sub>📌　SABİTLENEN PROJELER</sub>
 
 <p align="center">
-  <img src="./assets/toolkit.svg" width="100%" alt="Rust · Java · Python · TypeScript · Qt · Linux · Supabase">
+  <a href="https://github.com/EverVerity/Kami-InjectionFucker"><img src="./assets/kami.svg" width="49%" alt="KAMI — JVM ve mod analizi"></a>
+  <a href="https://github.com/EverVerity/AtlasAC"><img src="./assets/atlasac.svg" width="49%" alt="AtlasAC — JAR ve sınıf taraması"></a>
 </p>
 
-### Son 30 gün
+**KAMI** ile çalışan Minecraft oturumunu inceliyor, açık JAR dosyalarını ve silme kayıtlarını karşılaştırıyorum. **AtlasAC** ile arşivlerin içindeki Java sınıflarına odaklanıyorum.
 
-<a href="https://github.com/EverVerity?tab=repositories"><img width="100%" alt="EverVerity GitHub katkı grafiği" src="https://github-readme-activity-graph.vercel.app/graph?username=EverVerity&amp;bg_color=100c10&amp;color=efb8a8&amp;line=f04739&amp;point=fff0da&amp;area=true&amp;area_color=9c211f&amp;hide_border=true&amp;hide_title=true"></a>
+#### Diğer projeler
+
+[**AtlasAC Mobile**](https://github.com/EverVerity/AtlasAC-Mobile) · Android üzerinde yerel hile taraması<br>
+[**AtlasES**](https://github.com/EverVerity/AtlasES) · Windows ve Linux için masaüstü kabuğu<br>
+[**EVATEX**](https://github.com/EverVerity/EVATEX) · Minecraft için video arka planları<br>
+[**volt**](https://github.com/EverVerity/volt) · Minecraft için oyun içi araçlar
+
+#### Kullandığım teknolojiler
+
+<p align="center"><img src="https://skillicons.dev/icons?i=rust,java,python,ts,qt,linux,git,supabase&amp;theme=dark" width="70%" alt="Rust, Java, Python, TypeScript, Qt, Linux, Git ve Supabase"></p>
+
+#### Son 30 gündeki katkılarım
+
+<img width="100%" alt="EverVerity GitHub katkı grafiği" src="https://github-readme-activity-graph.vercel.app/graph?username=EverVerity&amp;bg_color=0b0f14&amp;color=b8bdc7&amp;line=e54446&amp;point=ffffff&amp;area=true&amp;area_color=951922&amp;hide_border=true&amp;hide_title=true">
 
 <img src="./assets/horizon.svg" width="100%" alt="">

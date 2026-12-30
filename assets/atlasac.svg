@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 218">
+ <defs><radialGradient id="glow"><stop stop-color="#d6dee9" stop-opacity=".14"/><stop offset="1" stop-color="#d6dee9" stop-opacity="0"/></radialGradient></defs>
+ <rect x="1" y="1" width="538" height="216" rx="20" fill="#0b0f14" stroke="#36383e" stroke-width="2"/>
+ <circle cx="419" cy="110" r="107" fill="url(#glow)"/>
+ <g fill="none" stroke="#d6dee9" stroke-width="1.7" transform="translate(418 109) rotate(16)"><circle r="79"/><ellipse rx="54" ry="79"/><ellipse rx="26" ry="79"/><path d="M0-79V79M-79 0H79"/><path d="M-75.26619427073486 24H75.26619427073486M-75.26619427073486 -24H75.26619427073486"/><path d="M-63.49803146555018 47H63.49803146555018M-63.49803146555018 -47H63.49803146555018"/><path d="M-44.8998886412873 65H44.8998886412873M-44.8998886412873 -65H44.8998886412873"/><ellipse rx="105" ry="29" transform="rotate(-22)" stroke="#ff4d4f" stroke-width="3"/><circle cx="98" cy="-34" r="5" fill="#ff4d4f" stroke="none"/></g>
+ <g font-family="Arial, sans-serif"><text x="29" y="79" font-size="51" font-weight="bold" fill="#fafafa">AtlasAC</text>
+ <text x="31" y="119" font-size="23" fill="#c0c4cd">JAR ve sınıf taraması</text>
+ <text x="31" y="185" font-size="18" font-weight="bold" fill="#d6dee9">Projeyi aç</text></g>
+ <path d="M130 184l13-13m-12 0h12v12" stroke="#d6dee9" stroke-width="2" fill="none"/></svg>
