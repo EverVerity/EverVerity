@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316">
+<title>01 Dec – 30 Dec 2026 · 76 contributions on 4 days</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#161619}
+.num{font-size:22px;font-weight:bold;text-anchor:middle}
+.day{font-size:15px;text-anchor:middle;fill:#55545a}
+@keyframes reveal{0%{opacity:.45}100%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.cell{animation:reveal .55s ease-out backwards}}
+</style>
+<rect width="960" height="316" fill="#f6f5ef"/>
+<path fill="#141416" d="M0 0H320L294 56H0Z"/>
+<text x="22" y="37" font-size="25" font-weight="bold" font-style="italic" style="fill:white">76 CONTRIBUTIONS</text>
+<text x="335" y="36" font-size="20" font-weight="bold">4 active days</text>
+<text x="937" y="36" text-anchor="end" font-size="20">01 Dec – 30 Dec 2026</text>
+<g class="cell" style="animation-delay:0ms" transform="translate(22 72)">
+<title>2026-12-01: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">01 Dec</text></g>
+<g class="cell" style="animation-delay:45ms" transform="translate(83 72)">
+<title>2026-12-02: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">02 Dec</text></g>
+<g class="cell" style="animation-delay:90ms" transform="translate(144 72)">
+<title>2026-12-03: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">03 Dec</text></g>
+<g class="cell" style="animation-delay:135ms" transform="translate(205 72)">
+<title>2026-12-04: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">04 Dec</text></g>
+<g class="cell" style="animation-delay:180ms" transform="translate(266 72)">
+<title>2026-12-05: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">05 Dec</text></g>
+<g class="cell" style="animation-delay:225ms" transform="translate(327 72)">
+<title>2026-12-06: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">06 Dec</text></g>
+<g class="cell" style="animation-delay:270ms" transform="translate(388 72)">
+<title>2026-12-07: 1</title>
+<rect width="57" height="73" fill="#171719"/>
+<text class="num" style="fill:#ffffff" x="28.5" y="42">1</text>
+<rect x="6" y="62" width="0.78" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">07 Dec</text></g>
+<g class="cell" style="animation-delay:315ms" transform="translate(449 72)">
+<title>2026-12-08: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">08 Dec</text></g>
+<g class="cell" style="animation-delay:360ms" transform="translate(510 72)">
+<title>2026-12-09: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">09 Dec</text></g>
+<g class="cell" style="animation-delay:405ms" transform="translate(571 72)">
+<title>2026-12-10: 58</title>
+<rect width="57" height="73" fill="#a62129"/>
+<text class="num" style="fill:#ffffff" x="28.5" y="42">58</text>
+<rect x="6" y="62" width="45.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">10 Dec</text></g>
+<g class="cell" style="animation-delay:450ms" transform="translate(632 72)">
+<title>2026-12-11: 3</title>
+<rect width="57" height="73" fill="#171719"/>
+<text class="num" style="fill:#ffffff" x="28.5" y="42">3</text>
+<rect x="6" y="62" width="2.33" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">11 Dec</text></g>
+<g class="cell" style="animation-delay:495ms" transform="translate(693 72)">
+<title>2026-12-12: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">12 Dec</text></g>
+<g class="cell" style="animation-delay:540ms" transform="translate(754 72)">
+<title>2026-12-13: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">13 Dec</text></g>
+<g class="cell" style="animation-delay:585ms" transform="translate(815 72)">
+<title>2026-12-14: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">14 Dec</text></g>
+<g class="cell" style="animation-delay:630ms" transform="translate(876 72)">
+<title>2026-12-15: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">15 Dec</text></g>
+<g class="cell" style="animation-delay:675ms" transform="translate(22 191)">
+<title>2026-12-16: 14</title>
+<rect width="57" height="73" fill="#171719"/>
+<text class="num" style="fill:#ffffff" x="28.5" y="42">14</text>
+<rect x="6" y="62" width="10.86" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">16 Dec</text></g>
+<g class="cell" style="animation-delay:720ms" transform="translate(83 191)">
+<title>2026-12-17: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">17 Dec</text></g>
+<g class="cell" style="animation-delay:765ms" transform="translate(144 191)">
+<title>2026-12-18: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">18 Dec</text></g>
+<g class="cell" style="animation-delay:810ms" transform="translate(205 191)">
+<title>2026-12-19: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">19 Dec</text></g>
+<g class="cell" style="animation-delay:855ms" transform="translate(266 191)">
+<title>2026-12-20: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">20 Dec</text></g>
+<g class="cell" style="animation-delay:900ms" transform="translate(327 191)">
+<title>2026-12-21: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">21 Dec</text></g>
+<g class="cell" style="animation-delay:945ms" transform="translate(388 191)">
+<title>2026-12-22: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">22 Dec</text></g>
+<g class="cell" style="animation-delay:990ms" transform="translate(449 191)">
+<title>2026-12-23: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">23 Dec</text></g>
+<g class="cell" style="animation-delay:1035ms" transform="translate(510 191)">
+<title>2026-12-24: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">24 Dec</text></g>
+<g class="cell" style="animation-delay:1080ms" transform="translate(571 191)">
+<title>2026-12-25: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">25 Dec</text></g>
+<g class="cell" style="animation-delay:1125ms" transform="translate(632 191)">
+<title>2026-12-26: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">26 Dec</text></g>
+<g class="cell" style="animation-delay:1170ms" transform="translate(693 191)">
+<title>2026-12-27: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">27 Dec</text></g>
+<g class="cell" style="animation-delay:1215ms" transform="translate(754 191)">
+<title>2026-12-28: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">28 Dec</text></g>
+<g class="cell" style="animation-delay:1260ms" transform="translate(815 191)">
+<title>2026-12-29: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">29 Dec</text></g>
+<g class="cell" style="animation-delay:1305ms" transform="translate(876 191)">
+<title>2026-12-30: 0</title>
+<rect width="57" height="73" fill="#e6e5df"/>
+<text class="num" style="fill:#77767a" x="28.5" y="42">0</text>
+<rect x="6" y="62" width="0.00" height="4" fill="white"/>
+<text class="day" x="28.5" y="94">30 Dec</text></g>
+</svg>

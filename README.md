@@ -18,6 +18,6 @@ Scans Java bytecode inside mods for signs of cheating.
 
 <img src="./assets/activity-ink.svg" width="100%" alt="Chapter 02 · Activity">
 
-<sub>GitHub contributions over the last 30 days</sub>
+<a href="https://github.com/EverVerity?tab=overview"><img src="./assets/calendar.svg" width="100%" alt="Daily GitHub contributions over the last 30 days"></a>
 
-<img width="100%" alt="Daily contributions by EverVerity" src="https://github-readme-activity-graph.vercel.app/graph?username=EverVerity&amp;bg_color=0d1117&amp;color=dedede&amp;line=efefef&amp;point=c43939&amp;area=true&amp;area_color=999999&amp;hide_border=true&amp;hide_title=true">
+<sub>Public profile activity · Last 30 days · Red marks the busiest days · <a href="https://github.com/EverVerity/EverVerity/actions/workflows/activity.yml">Refresh history</a></sub>
