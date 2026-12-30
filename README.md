@@ -1,4 +1,4 @@
-<img src="./assets/raphaellsama.png" width="100%" alt="Raphaellsama · @EverVerity">
+<img src="./assets/raphaellsama-x.png" width="100%" alt="Raphaellsama · @EverVerity">
 
 I build anti-cheat tools for Minecraft. I read Java bytecode to see what a mod can do and check live sessions to see what actually ran.
 
