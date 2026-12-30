@@ -6,7 +6,7 @@ I build anti-cheat tools for Minecraft. I read Java bytecode to see what a mod c
 
 <a href="https://github.com/EverVerity/Kami-InjectionFucker"><img align="left" src="./assets/kami-logo.png" width="46" alt="KAMI"></a>
 <strong><a href="https://github.com/EverVerity/Kami-InjectionFucker">KAMI</a></strong><br>
-Checks which JARs Minecraft has open and which files were deleted during play.
+Best SS Tool!
 
 <a href="https://github.com/EverVerity/AtlasAC"><img align="left" src="./assets/atlasac-logo.png" width="46" alt="AtlasAC"></a>
 <strong><a href="https://github.com/EverVerity/AtlasAC">AtlasAC</a></strong><br>

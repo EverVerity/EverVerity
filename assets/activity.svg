@@ -8,4 +8,22 @@
 <text x="15" y="34" font-size="19" fill="#fff">CH. 02</text>
 <text x="118" y="36" font-size="25" letter-spacing="1" fill="#101012">ACTIVITY</text></g>
 <path fill="#f6f5ef" d="M310 4h6l-22 46h-6zM323 4h3l-22 46h-3zM372 28l582-5v5zM655 36l299-4v3zM763 18l191-6v4z"/>
+<style>
+@keyframes rush {
+  0% {transform:translateX(-630px)}
+  62%,100% {transform:translateX(700px)}
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ink {animation:rush 4.6s cubic-bezier(.38,.12,.37,.95) infinite}
+  .echo {animation-delay:-2.3s; animation-duration:5.4s}
+}
+</style>
+<clipPath id="panel"><path d="M340 4H955V50H318Z"/></clipPath>
+<g clip-path="url(#panel)">
+  <g class="ink" fill="#ec4747">
+    <path d="M334 29L645 21L640 27Z M494 36L631 30L627 34Z"/>
+    <path d="M652 19l9-1-6 10h-9zM666 17h4l-6 10h-4z"/>
+  </g>
+  <path class="ink echo" fill="#f6f5ef" d="M366 14L632 8L629 12Z M530 45L870 38L866 42Z"/>
+</g>
 </svg>
