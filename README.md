@@ -16,7 +16,7 @@ Scans Java bytecode inside mods for signs of cheating.
 
 <img src="./assets/manga.png" width="100%" alt="A quiet moment at a train station, told in three manga panels.">
 
-<img src="./assets/activity.svg" width="100%" alt="Chapter 02 · Activity">
+<img src="./assets/activity-ink.svg" width="100%" alt="Chapter 02 · Activity">
 
 <sub>GitHub contributions over the last 30 days</sub>
 
