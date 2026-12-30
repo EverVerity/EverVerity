@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 54" width="960" height="54">
+<defs><pattern id="tone" width="6" height="6" patternUnits="userSpaceOnUse"><path fill="#171719" d="M0 0h6v6H0z"/><circle cx="3" cy="3" r="1.1" fill="#eeeae2"/></pattern></defs>
+<path fill="#f6f5ef" d="M0 0h960v54H0z"/>
+<path d="M2 2H958V52H2Z" fill="url(#tone)" stroke="#101012" stroke-width="3"/>
+<path fill="#f6f5ef" stroke="#101012" stroke-width="3" d="M2 2H294L271 52H2Z"/>
+<path fill="#101012" d="M2 2h110L89 52H2z"/>
+<g font-family="Arial, sans-serif" font-style="italic" font-weight="900">
+<text x="15" y="34" font-size="19" fill="#fff">CH. 01</text>
+<text x="118" y="36" font-size="25" letter-spacing="1" fill="#101012">PROJECTS</text></g>
+<path fill="#f6f5ef" d="M310 4h6l-22 46h-6zM323 4h3l-22 46h-3zM372 28l582-5v5zM655 36l299-4v3zM763 18l191-6v4z"/>
+</svg>
