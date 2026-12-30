@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48">
+<style>@keyframes reveal{0%{width:0}100%{width:700px}}#reveal{animation:reveal 2.6s steps(44) both}@media(prefers-reduced-motion:reduce){#reveal{animation:none}}</style>
+<clipPath id="clip"><rect id="reveal" x="140" width="700" height="48"/></clipPath>
+<g clip-path="url(#clip)" fill="#c34b50" text-anchor="middle" font-weight="bold" font-size="20" letter-spacing="2" font-family="monospace"><text x="480" y="32">MINECRAFT  /  ANTI-CHEAT  /  DIGITAL FORENSICS</text></g>
+</svg>

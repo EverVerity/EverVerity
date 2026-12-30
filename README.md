@@ -1,55 +1,32 @@
-<div align="left">
+<p align="center">
+  <img src="./assets/raphaellsama.png" width="100%" alt="Raphaellsama · Anti-Cheat / Digital Forensics">
+  <img src="./assets/intro.svg" width="100%" alt="Minecraft · Anti-Cheat · Digital Forensics">
+</p>
 
-# EverVerity
+### Selam, ben Raphaellsama.
 
-**Systems, Security & Anti-Cheat Engineering**
+Minecraft için hile tespit araçları geliştiriyorum. Bir modun bilgisayarda bulunması, oyunda kullanıldığını göstermez. Peki ikisini nasıl ayırt ederiz?
 
-Zero-trace forensic inspection engines, binary/archive analysis, Windows kernel lifecycle tooling, and Minecraft client infrastructure.
+Bu sorunun peşinden giderken Java bytecode’unu inceliyor, çalışan JVM’in açık tuttuğu JAR dosyalarını kontrol ediyor ve silme kayıtlarını oyun oturumuyla karşılaştırıyorum.
 
-</div>
+## Üzerinde çalıştığım projeler
 
----
+| Proje | Ne yapıyor? |
+| :--- | :--- |
+| **[KAMI](https://github.com/EverVerity/Kami-InjectionFucker)** | Minecraft oturumundaki modları ve JVM bulgularını inceler. KAMI AI ile seçtiğin bulgunun ne anlama geldiğini sorabilirsin. |
+| **[AtlasAC](https://github.com/EverVerity/AtlasAC)** | Windows ve Linux’ta JAR arşivlerini ve Java sınıflarını tarar. [AAC Wiki](https://github.com/EverVerity/AAC-Wiki) tarama sonuçlarını yorumlamaya yardımcı olur. |
+| **[AtlasAC Mobile](https://github.com/EverVerity/AtlasAC-Mobile)** | Android cihazlarda yerel hile taraması yapar. |
 
-## Engineering Focus
+### Minecraft ve masaüstü
 
-- **Anti-Cheat & Forensic Tooling:** Ephemeral RAM-only inspection pipelines, NTFS USN Journal analysis, Windows Job Object process isolation, and native PE/DLL/JAR signature engines.
-- **Client & Runtime Systems:** JVM bytecode/class-path inspection, Fabric client architecture, ring-buffer video capture, and automated server telemetry.
-- **Distribution & Reliability:** Deterministic single-file packaging, strict zero-footprint verification, and low-overhead cross-platform deployment (Windows, Linux, Android).
+[EVATEX](https://github.com/EverVerity/EVATEX) ile Minecraft’a video arka planları ekliyorum. [volt](https://github.com/EverVerity/volt) oyun içi araçlarımı bir araya getiriyor. [AtlasES](https://github.com/EverVerity/AtlasES) ise Windows ve Linux için geliştirdiğim masaüstü kabuğu.
 
----
+<p align="center">
+  <img src="./assets/toolkit.svg" width="100%" alt="Rust · Java · Python · TypeScript · Qt · Linux · Supabase">
+</p>
 
-## Projects (Ordered by Scope & Priority)
+### Son 30 gün
 
-### Flagship Systems
+<a href="https://github.com/EverVerity?tab=repositories"><img width="100%" alt="EverVerity GitHub katkı grafiği" src="https://github-readme-activity-graph.vercel.app/graph?username=EverVerity&amp;bg_color=100c10&amp;color=efb8a8&amp;line=f04739&amp;point=fff0da&amp;area=true&amp;area_color=9c211f&amp;hide_border=true&amp;hide_title=true"></a>
 
-| Priority | Project | Platform | Scope & Architecture | Status |
-|---|---|---|---|---|
-| **01** | **Kami Injection Fucker** | Windows / JVM / Native | Primary flagship project. Deep injection detection, runtime memory integrity verification, and native countermeasure architecture. | Upcoming Release |
-| **02** | [**AtlasAC**](https://github.com/EverVerity/AtlasAC) | Windows x64 / Linux x64 | Zero-trace, RAM-only desktop forensic and anti-cheat inspection engine (`0 B` disk footprint, `4.7x` scan speedup, Windows Job Object isolation, `50 MB` standalone binary). | `v0.3.32` Active |
-| **03** | [**AtlasAC-Mobile**](https://github.com/EverVerity/AtlasAC-Mobile) | Android | On-device mobile anti-cheat inspection, archive analysis, and structured session reporting engine. | `v4.7+` Active |
-
-### Core Client & Media Projects
-
-| Priority | Project | Platform | Scope & Architecture |
-|---|---|---|---|
-| **04** | [**volt**](https://github.com/EverVerity/volt) | Minecraft Fabric (Java) | Local instant replay ring-buffer, clip library, and full-screen in-game clip studio. |
-| **05** | [**evatex-background**](https://github.com/EverVerity/evatex-background) | Minecraft Fabric (Modrinth) | Zero-install main menu video background engine with bundled/verified FFmpeg integration. |
-
-### Infrastructure & Utilities
-
-| Priority | Project | Stack | Purpose |
-|---|---|---|---|
-| **06** | [**AAC-Wiki**](https://github.com/EverVerity/AAC-Wiki) | HTML / CSS / JS | Static technical documentation and operational reference guide for AtlasOyuncu AAC. |
-| **07** | [**RehberBot-TakipBot**](https://github.com/EverVerity/RehberBot-TakipBot) | Node.js / Mineflayer | Multi-mode automated guide and staff activity tracking bot suite with web panels. |
-| **08** | [**-ReachDisplay-**](https://github.com/EverVerity/-ReachDisplay-) | Java / Fabric | Client-side combat reach, attack classification, latency telemetry, and CSV logger. |
-| **09** | [**Linux-AFK-Bot**](https://github.com/EverVerity/Linux-AFK-Bot) | Node.js / Mineflayer | Minimal single-account AFK client with local web console for Linux servers. |
-
----
-
-## Core Stack
-
-```text
-Languages   : Python · Java · JavaScript · C / Win32 API · Bash
-Platforms   : Windows (Win32 / NTFS / Job Objects) · Linux x64 · Android
-Domains     : Anti-Cheat · Digital Forensics · Binary/JAR Analysis · Fabric Modding
-```
+<img src="./assets/horizon.svg" width="100%" alt="">
