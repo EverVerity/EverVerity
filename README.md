@@ -10,11 +10,11 @@ Best SS Tool!
 
 <a href="https://github.com/EverVerity/AtlasAC"><img align="left" src="./assets/atlasac-logo.png" width="46" alt="AtlasAC"></a>
 <strong><a href="https://github.com/EverVerity/AtlasAC">AtlasAC</a></strong><br>
-Scans Java bytecode inside mods for signs of cheating.
+No Cheat Goes Unseen!
 
 <a href="https://github.com/EverVerity/AtlasAC-Mobile"><img align="left" src="./assets/atlasac-logo.png" width="46" alt="AtlasAC Mobile"></a>
 <strong><a href="https://github.com/EverVerity/AtlasAC-Mobile">AtlasAC Mobile</a></strong><br>
-Runs anti-cheat scans on Android devices.
+Fair Play, Anywhere!
 
 <sub><a href="https://github.com/EverVerity/AtlasES">AtlasES</a>　·　<a href="https://github.com/EverVerity/EVATEX">EVATEX</a>　·　<a href="https://github.com/EverVerity/volt">volt</a></sub>
 
