@@ -27,8 +27,12 @@ def render(days):
 text{{font-family:Arial,sans-serif;fill:#161619}}
 .num{{font-size:22px;font-weight:bold;text-anchor:middle}}
 .day{{font-size:15px;text-anchor:middle;fill:#55545a}}
-@keyframes reveal{{0%{{opacity:.45}}100%{{opacity:1}}}}
-@media(prefers-reduced-motion:no-preference){{.cell{{animation:reveal .55s ease-out backwards}}}}
+@keyframes wave{{0%,16%,100%{{transform:translateY(0)}}7%{{transform:translateY(-6px)}}}}
+@keyframes flash{{0%,16%,100%{{opacity:0}}7%{{opacity:1}}}}
+@media (prefers-reduced-motion:no-preference){{
+  .tile{{animation:wave 6s ease-in-out var(--delay) infinite}}
+  .stroke{{animation:flash 6s ease-in-out var(--delay) infinite}}
+}}
 </style>
 <rect width="960" height="316" fill="#f6f5ef"/>
 <path fill="#141416" d="M0 0H320L294 56H0Z"/>
@@ -39,11 +43,14 @@ text{{font-family:Arial,sans-serif;fill:#161619}}
         x,y = 22 + i%15*61, 72 + i//15*119
         shade = '#a62129' if n and n == peak else '#171719' if n else '#e6e5df'
         ink = '#ffffff' if n else '#77767a'
-        lines.append(f'''<g class="cell" style="animation-delay:{i*45}ms" transform="translate({x} {y})">
+        lines.append(f'''<g class="cell" style="--delay:{i*130}ms" transform="translate({x} {y})">
 <title>{day}: {n}</title>
+<g class="tile">
 <rect width="57" height="73" fill="{shade}"/>
 <text class="num" style="fill:{ink}" x="28.5" y="42">{n}</text>
 <rect x="6" y="62" width="{45*n/max(peak,1):.2f}" height="4" fill="white"/>
+<path class="stroke" d="M0 0H57V5L0 2Z" fill="{'#fff' if n else '#19191b'}" opacity="0"/>
+</g>
 <text class="day" x="28.5" y="94">{day:%d %b}</text></g>''')
     return '\n'.join(lines+['</svg>',''])
 
